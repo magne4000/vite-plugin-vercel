@@ -30,8 +30,8 @@
   },
   "devDependencies": {
     "@types/node": "^22.19.15",
-    "tsdown": "^0.23.10",
-    "typescript": "^7.0.2",
+    "tsdown": "^0.23.13",
+    "typescript": "^7.1.2",
     "vite": "^7.3.8",
     "vitest": "^5.1.2"
   },
@@ -39,16 +39,16 @@
     "@manypkg/find-root": "^3.1.0",
     "@universal-deploy/store": "^0.3.0",
     "@universal-deploy/vite": "^0.2.3",
-    "@vercel/build-utils": "^15.13.0",
-    "@vercel/nft": "^1.11.22",
-    "@vercel/routing-utils": "^6.6.2",
+    "@vercel/build-utils": "^15.17.0",
+    "@vercel/nft": "^1.11.23",
+    "@vercel/routing-utils": "^6.6.6",
     "@vite-plugin-vercel/schemas": "workspace:^",
     "convert-route": "^2.0.0",
     "fast-glob": "^3.3.3",
-    "magicast": "^0.5.5",
-    "nf3": "^0.4.4",
-    "oxc-transform": "^0.162.0",
+    "magicast": "^0.6.0",
+    "nf3": "^0.4.5",
+    "oxc-transform": "^0.164.0",
     "p-limit": "^7.3.3",
-    "rolldown": "^1.5.0"
+    "rolldown": "^1.6.0"
   }
 }
