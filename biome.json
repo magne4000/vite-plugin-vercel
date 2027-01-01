@@ -52,6 +52,12 @@
       "linter": {
         "enabled": false
       }
+    },
+    {
+      "includes": ["**/CHANGELOG.md"],
+      "formatter": {
+        "enabled": false
+      }
     }
   ]
 }
