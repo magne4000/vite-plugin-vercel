@@ -1,5 +1,11 @@
 # vite-plugin-vercel
 
+## 11.3.0
+
+### Minor Changes
+
+- 5af03c1: feat: upgrade `@vercel/build-utils` to v15. Serverless functions now default to the Node.js 26 runtime (`nodejs26.x`), also when `engines.node` in `package.json` is a broad range such as `>=20`. Set `engines.node` to `24.x` to stay on Node.js 24.
+
 ## 11.2.0
 
 ### Minor Changes
@@ -54,7 +60,6 @@
 - 5491975: feat!: support `{ fetch }` server entries
 
   This version introduces several breaking changes to better align with the latest Vercel and Vite standards. Key changes include:
-
   - Support for `{ fetch }` server entries, replacing the old handler format.
   - Mandatory explicit entry declaration via `getVercelEntries()` or similar.
   - Plugin options now directly handle `rewrites`, `headers`, `redirects`, and other Vercel configuration.
